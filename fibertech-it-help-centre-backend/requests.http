@@ -1,0 +1,17 @@
+### Health Check
+GET http://127.0.0.1:5000/api/health
+
+###
+
+### Get All Articles
+GET http://127.0.0.1:5000/api/articles
+
+###
+
+### Get Article by Slug
+GET http://127.0.0.1:5000/api/articles/computer-wont-turn-on
+
+###
+
+### Article Not Found
+GET http://127.0.0.1:5000/api/articles/not-existing-article

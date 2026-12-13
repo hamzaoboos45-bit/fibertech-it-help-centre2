@@ -1,0 +1,79 @@
+# Environment variables and secrets
+.env
+.env.local
+.env.production
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Flask local database
+instance/
+
+# Node.js
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Build files
+dist/
+build/
+
+# Editor files
+.vscode/
+# Logs
+*.log
+logs/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Test & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Python environments
+.env.*
+!.env.example
+
+# Vercel
+.vercel/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# Secrets and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+secrets.json
+
+# Session and runtime data
+flask_session/
+sessions/
+instance/
+*.pid
+
+# Python package/build artifacts
+*.egg-info/
+.pytest_cache/
+
+# Local uploads and temporary files
+uploads/
+tmp/
+temp/
+
+# Docker local overrides
+docker-compose.override.yml

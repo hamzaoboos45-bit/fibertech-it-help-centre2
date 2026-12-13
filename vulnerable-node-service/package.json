@@ -1,0 +1,13 @@
+{
+  "name": "vulnerable-node-service",
+  "version": "1.0.0",
+  "description": "Vulnerable Node.js service for CVE-2026-111497 Demo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.0.1",
+    "cors": "^2.8.5"
+  }
+}
